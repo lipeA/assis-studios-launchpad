@@ -97,6 +97,10 @@ const Footer = () => {
           </div>
         </div>
 
+        <p className="text-sm text-muted-foreground text-center mb-6">
+          Assis Studios é operada por Felipe Assis de Jesus, empresário individual, CNPJ 47.361.466/0001-86.
+        </p>
+
         {/* Bottom */}
         <div className="border-t border-border pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-sm text-muted-foreground text-center md:text-left">
